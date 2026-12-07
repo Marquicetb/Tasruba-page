@@ -3,6 +3,8 @@ body {
   background-size: cover;
   background-position: center;
   background-color: pink;
+  background-size: 56px 28px;
+  background-repeat: repeat;
 }
 
 img {
