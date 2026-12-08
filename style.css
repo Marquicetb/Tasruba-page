@@ -7,13 +7,21 @@ body {
   background-repeat: repeat;
 }
 
-img {
-  width: 20%;
-  height: 20%;
+
+
+.intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
 }
 
-h3 {
-  text-align: right;
+.intro-text {
+  flex: 1;
+}
+
+.intro h3 {
+  margin-top: 0;
+  text-align: left;
 }
 
 .dropdown {
