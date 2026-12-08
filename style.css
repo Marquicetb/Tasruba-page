@@ -23,6 +23,9 @@ body {
   margin-top: 0;
   text-align: left;
 }
+.intro-text p {
+  font-weight: bold;
+}
 
 .dropdown {
   position: relative;
