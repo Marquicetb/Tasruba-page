@@ -63,3 +63,10 @@ body {
   color: white;
   text-decoration: none;
 }
+footer {
+  background-color: rgb(255, 143, 162);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin: auto;
+}
