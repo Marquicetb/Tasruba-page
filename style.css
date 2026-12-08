@@ -49,6 +49,8 @@ body {
 }
 
 .dropbutn {
+  display: inline-block;
+  list-style: none;
   background-color: #e26f8f;
   color: white;
   padding: 10px 16px;
@@ -59,12 +61,16 @@ body {
 }
 
 .dropdown-content {
-
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  background-color: #e26f8f;
   z-index: 1;
+  display: none;
 }
 
-.dropdown:hover .dropdown-content,
-.dropdown:focus-within .dropdown-content {
+.dropdown[open] .dropdown-content {
   display: block;
 }
 
@@ -75,7 +81,7 @@ body {
   text-decoration: none;
 }
 footer {
-  background-color: rgb(255, 143, 162);
+  background-color: #e26f8f;
   color: #ffffff;
   text-align: center;
   padding: 20px;
