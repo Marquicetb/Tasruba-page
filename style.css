@@ -13,11 +13,6 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 1rem;
-  background-color: rgba(255, 255, 255, 0.5);
-  width: 200px;
-  border: 14.5px solid pink;
-  padding: 50px;
-  margin: 20px;
 }
 
 .intro-text {
@@ -29,7 +24,11 @@ body {
   text-align: left;
 }
 .intro-text p {
-
+  background-color: rgba(255, 255, 255, 0.5);
+  width: 200px;
+  border: 14.5px solid pink;
+  padding: 50px;
+  margin: 20px;
   font-weight: bold;
 }
 
