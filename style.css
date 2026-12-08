@@ -7,7 +7,18 @@
   background-repeat: repeat;
 }
 
-
+.profile-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 280px;
+  height: 320px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 10px;
+  border: 3px solid #ce538a;
+}
 
 .intro {
   display: flex;
@@ -24,11 +35,6 @@
   text-align: left;
 }
 .intro-text p {
-  background-color: rgba(255, 255, 255, 0.5);
-  width: 200px;
-  border: 14.5px solid pink;
-  padding: 50px;
-  margin: 20px;
   font-weight: bold;
 }
 
